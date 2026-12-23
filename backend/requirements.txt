@@ -19,7 +19,7 @@ psycopg2-binary==2.9.11
 # Authentication & Security
 PyJWT==2.10.1
 pyotp==2.9.0
-cryptography==46.0.3
+cryptography==50.0.0
 twilio==9.9.0
 
 # ML & Data Processing
