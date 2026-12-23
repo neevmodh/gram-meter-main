@@ -36,7 +36,7 @@ pydantic==2.12.5
 
 # Utilities
 python-decouple==3.8
-python-dotenv==1.2.1
+python-dotenv==1.2.2
 requests==2.32.5
 redis==7.1.0
 PyYAML==6.0.3
